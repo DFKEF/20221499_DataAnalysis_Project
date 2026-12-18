@@ -7793,7 +7793,181 @@ a.anchor-link {
     white-space: normal;
   }
 </style>
-<!-- End of mermaid configuration --></head>
+<!-- End of mermaid configuration -->
+<!-- Clean Tutorial Typography & Layout Skin -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg-page: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #475569;
+    --accent: #2563eb;
+    --border-soft: #e2e8f0;
+  }
+
+  html, body {
+    background-color: var(--bg-page) !important;
+    color: var(--text-main) !important;
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif !important;
+    line-height: 1.8 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main, body.jp-Notebook {
+    max-width: 1040px !important;
+    margin: 32px auto 64px auto !important;
+    padding: 48px 56px !important;
+    background: var(--bg-card) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06) !important;
+    border: 1px solid var(--border-soft) !important;
+  }
+
+  @media (max-width: 768px) {
+    main, body.jp-Notebook {
+      margin: 0 !important;
+      padding: 24px 18px !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+  }
+
+  /* Headings */
+  .jp-RenderedMarkdown h2 {
+    margin-top: 2.4em !important;
+    margin-bottom: 0.9em !important;
+    padding-bottom: 0.4em !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+    color: #0f172a !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+  }
+  .jp-RenderedMarkdown h3 {
+    margin-top: 1.9em !important;
+    margin-bottom: 0.7em !important;
+    color: #1e293b !important;
+    font-weight: 700 !important;
+  }
+  .jp-RenderedMarkdown h4 {
+    margin-top: 1.6em !important;
+    margin-bottom: 0.55em !important;
+    color: #0f172a !important;
+    font-weight: 700 !important;
+    padding-left: 10px !important;
+    border-left: 4px solid var(--accent) !important;
+  }
+  .jp-RenderedMarkdown h5 {
+    margin-top: 1.3em !important;
+    margin-bottom: 0.45em !important;
+    color: #1e293b !important;
+    font-weight: 700 !important;
+    font-size: 1.06em !important;
+  }
+
+  .jp-RenderedMarkdown p,
+  .jp-RenderedMarkdown li {
+    font-size: 15.5px !important;
+    line-height: 1.82 !important;
+    color: var(--text-main) !important;
+  }
+
+  .jp-RenderedMarkdown a {
+    color: var(--accent) !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid rgba(37, 99, 235, 0.3) !important;
+  }
+  .jp-RenderedMarkdown a:hover {
+    border-bottom-color: var(--accent) !important;
+  }
+
+  .jp-RenderedMarkdown blockquote {
+    margin: 1.1em 0 !important;
+    padding: 12px 18px !important;
+    background: #f8fafc !important;
+    border-left: 4px solid #3b82f6 !important;
+    border-radius: 0 8px 8px 0 !important;
+    color: #334155 !important;
+  }
+
+  .jp-RenderedMarkdown code {
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+    padding: 2px 6px !important;
+    border-radius: 5px !important;
+    font-size: 0.88em !important;
+  }
+
+  .jp-RenderedMarkdown hr {
+    border: none !important;
+    border-top: 1px solid #e2e8f0 !important;
+    margin: 2.2em 0 !important;
+  }
+
+  /* Tables (both Markdown & Pandas DataFrame outputs) */
+  .jp-RenderedMarkdown table,
+  .jp-RenderedHTMLCommon table,
+  table.dataframe {
+    border-collapse: collapse !important;
+    width: auto !important;
+    max-width: 100% !important;
+    margin: 1.2em 0 !important;
+    font-size: 13.8px !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+  }
+  .jp-RenderedMarkdown th,
+  table.dataframe th {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+    font-weight: 600 !important;
+    padding: 9px 12px !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+  }
+  .jp-RenderedMarkdown td,
+  table.dataframe td {
+    padding: 8px 12px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+  }
+  .jp-RenderedMarkdown tr:hover td,
+  table.dataframe tbody tr:hover td {
+    background-color: #f8fafc !important;
+  }
+
+  /* Code cells & prompts */
+  .jp-InputPrompt, .jp-OutputPrompt {
+    min-width: 54px !important;
+    font-size: 11.5px !important;
+    color: #94a3b8 !important;
+  }
+  .jp-CodeMirrorEditor, .jp-InputArea-editor {
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+  }
+  .jp-OutputArea-output pre {
+    background: #fcfcfd !important;
+    border-radius: 6px !important;
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+    color: #334155 !important;
+  }
+
+  /* Responsive centered charts */
+  .jp-RenderedImage img {
+    display: block !important;
+    margin: 14px auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 6px !important;
+  }
+</style>
+
+</head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f7faa1b">
