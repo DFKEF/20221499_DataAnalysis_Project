@@ -7816,22 +7816,48 @@ a.anchor-link {
     padding: 0 !important;
   }
 
-  main, body.jp-Notebook {
-    max-width: 1040px !important;
-    margin: 32px auto 64px auto !important;
-    padding: 48px 56px !important;
+  body.jp-Notebook {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 28px 24px 64px 24px !important;
+    background: var(--bg-page) !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  main {
+    max-width: 1320px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 44px 48px !important;
     background: var(--bg-card) !important;
     border-radius: 14px !important;
     box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06) !important;
     border: 1px solid var(--border-soft) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Remove empty left prompt gutter on Markdown cells so prose spans full width */
+  .jp-MarkdownCell .jp-InputPrompt,
+  .jp-MarkdownCell .jp-Collapser {
+    display: none !important;
+  }
+  .jp-MarkdownCell .jp-Cell-inputWrapper,
+  .jp-MarkdownCell .jp-InputArea,
+  .jp-RenderedMarkdown {
+    max-width: 100% !important;
+    width: 100% !important;
   }
 
   @media (max-width: 768px) {
-    main, body.jp-Notebook {
-      margin: 0 !important;
+    body.jp-Notebook {
+      padding: 0 !important;
+    }
+    main {
       padding: 24px 18px !important;
       border-radius: 0 !important;
       box-shadow: none !important;
+      border: none !important;
     }
   }
 
